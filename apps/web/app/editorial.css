@@ -1,0 +1,49 @@
+/* A restrained editorial layer: near-black, paper-white and mint. */
+:root { --paper: #090d0c; --surface: #111715; --surface-strong: #171e1b; --ink: #f2f3eb; --ash: #a5afa9; --line: #ffffff18; --blue: var(--mint); --violet: var(--mint); }
+body, .app-shell, .shell-content { background: var(--paper); }
+.shell-sidebar, .shell-drawer { background: #0d1310; border-right-color: #ffffff12; }
+.shell-mobile-header { background: #0d1310f5; }
+.shell-nav-link { color: #a5afa9; border-radius: 4px; }
+.shell-nav-link[aria-current="page"] { color: #b3ffe5; text-shadow: 0 0 12px #5ee7c459; }
+.shell-post { background: var(--mint); border-radius: 5px; }
+.shell-wallet > div > button { border-radius: 5px; }
+.shell-group-label, .shell-footnote, .shell-help, .shell-categories { color: #8a9a90; }
+.shell-page-content .work-panel, .shell-page-content .work-metrics > div:nth-child(n), .surface-card { background: var(--surface); box-shadow: none; border-radius: 8px; }
+.aurora-shell::after, .premium-surface::after { display: none; }
+.gradient-text { color: var(--mint); background: none; -webkit-text-fill-color: currentColor; }
+.editorial-home { background: var(--paper); }
+.shell-page-content main.editorial-home > .editorial-hero { padding: 70px 5% 48px; }
+.editorial-hero-rule { height: 2px; width: 58px; background: var(--mint); margin-bottom: 44px; }
+.editorial-hero h1 { margin: 0; color: var(--ink); font-size: clamp(3.4rem,7.5vw,8rem); font-weight: 500; line-height: .98; letter-spacing: -.065em; filter: none; }
+.editorial-hero-title { display: block; color: var(--mint); margin: 18px 0 0 19%; }
+.editorial-hero p { margin: 48px 0 0 auto; padding-top: 26px; border-top: 1px solid var(--line); max-width: 440px; font-size: 16px; line-height: 1.8; color: var(--ash); }
+.editorial-home h2 { max-width: 630px; font-weight: 500; letter-spacing: -.05em; }
+.editorial-category { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: baseline; border-top: 1px solid var(--line); padding: 23px 0; transition: padding .2s; }
+.editorial-category:last-child { border-bottom: 1px solid var(--line); }
+.editorial-category > div { display: grid; grid-template-columns: 1fr 1fr; align-items: baseline; gap: 24px; }
+.editorial-category h3 { font-size: clamp(1.25rem,2.4vw,2rem); font-weight: 500; letter-spacing: -.04em; }
+.editorial-category p { margin: 0; }
+.editorial-category:hover { padding-left: 10px; }
+.editorial-ledger { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.4fr); gap: 48px; }
+.editorial-vault { filter: grayscale(1); opacity: .8; }
+.editorial-task { display: grid; grid-template-columns: 30px minmax(0,1fr); gap: 16px; padding: 28px 0; border-top: 1px solid var(--line); }
+.editorial-task:last-child { border-bottom: 1px solid var(--line); }
+.editorial-task > p { grid-column: 2; color: var(--mint); }
+.editorial-testimonials { background: var(--paper); }
+.editorial-testimonials > div { align-items: stretch; text-align: left; }
+.editorial-testimonials > div > div:first-child { align-items: flex-start; padding-inline: 34px; }
+.editorial-testimonials .testimonial-card { background: transparent; border: 0; border-left: 1px solid var(--line); border-radius: 0; box-shadow: none; }
+.editorial-testimonials .testimonial-card img { filter: grayscale(1); }
+@media (min-width: 1600px) { .editorial-hero { max-width: 1440px; margin-inline: auto; } }
+@media (max-width: 760px) {
+  .shell-page-content main.editorial-home > .editorial-hero { padding: 38px 20px; }
+  .editorial-hero-rule { margin-bottom: 32px; }
+  .editorial-hero h1 { font-size: clamp(2.9rem,10.5vw,5rem); }
+  .editorial-hero-title { margin-left: 8%; }
+  .editorial-hero p { margin-top: 40px; }
+  .editorial-category { grid-template-columns: 30px 1fr; }
+  .editorial-category > div { grid-template-columns: 1fr; gap: 5px; }
+  .editorial-ledger { grid-template-columns: 1fr; gap: 36px; }
+  .editorial-testimonials > div > div:first-child { padding-inline: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .editorial-category { transition: none; } }

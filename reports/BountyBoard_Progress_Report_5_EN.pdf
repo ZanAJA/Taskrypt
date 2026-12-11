@@ -1,0 +1,464 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 8 >>
+endobj
+5 0 obj
+<< /Length 1264 >>
+stream
+q 0.000 0.000 0.000 rg 0 0 596 842 re f Q
+q 0.030 0.120 0.100 rg 0 722 m 596 842 l 596 632 l 0 512 l h f Q
+q 0.220 0.080 0.420 rg 0 322 m 596 477 l 596 322 l 0 142 l h f Q
+q 0.000 0.460 0.280 rg 0 542 m 596 672 l 596 547 l 0 397 l h f Q
+BT /F2 13 Tf 0.080 0.950 0.580 rg 54 722 Td (PROGRESS REPORT 5) Tj ET
+BT /F2 42 Tf 1.000 1.000 1.000 rg 54 657 Td (Decentralized) Tj ET
+BT /F2 42 Tf 1.000 1.000 1.000 rg 54 610 Td (Bounty Board) Tj ET
+BT /F1 14 Tf 0.700 0.700 0.750 rg 54 560 Td (Escrow-backed work queue for funded tasks, submissions,) Tj ET
+BT /F1 14 Tf 0.700 0.700 0.750 rg 54 538 Td (reviews, disputes, and indexed project visibility.) Tj ET
+q 0.080 0.950 0.580 rg 54 468.5 310 1.5 re f Q
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 422 Td (Current System Snapshot) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 394 Td (Prepared in English | 13 May 2026) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 372 Td (Repository: Bounty Things) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 350 Td (Status: Demo mode ready, smart contract integration prepared) Tj ET
+q 0.7 w 0.180 0.180 0.220 RG 54 44 m 542 44 l S Q
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 54 25 Td (Decentralized Bounty Board) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 406 25 Td (English system progress document) Tj ET
+
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 596 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4405 >>
+stream
+q 0.000 0.000 0.000 rg 0 0 596 842 re f Q
+q 0.020 0.300 0.200 rg 0 842 m 250 842 l 120 722 l 0 692 l h f Q
+q 0.220 0.080 0.420 rg 596 822 m 596 687 l 380 762 l 460 842 l h f Q
+q 0.7 w 0.180 0.180 0.220 RG 54 790 m 542 790 l S Q
+BT /F2 8.5 Tf 0.080 0.950 0.580 rg 54 806 Td (EXECUTIVE SUMMARY) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 426 806 Td (Progress Report 5 | Page 2) Tj ET
+BT /F2 28 Tf 1.000 1.000 1.000 rg 54 742 Td (Executive Summary) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 707 Td (The current system is a decentralized bounty board that lets project posters fund tasks,) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 690 Td (lets hunters claim or apply for work, and uses escrow rules to release or refund funds.) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 673 Td (The frontend currently runs in demo mode with realistic sample bounties while the) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 656 Td (contract deployment address is pending.) Tj ET
+q 0.070 0.070 0.100 rg 54 499 225 128 re f Q
+q 0.080 0.950 0.580 rg 54 499 4 128 re f Q
+q 0.8 w 0.170 0.170 0.200 RG 54 499 225 128 re S Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 72 600 Td (Project Goal) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 577 Td (Create a transparent bounty workflow) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 563 Td (where rewards are locked before work) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 549 Td (begins and each state transition is) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 535 Td (visible to users.) Tj ET
+q 0.070 0.070 0.100 rg 318 499 225 128 re f Q
+q 0.600 0.270 1.000 rg 318 499 4 128 re f Q
+q 0.8 w 0.170 0.170 0.200 RG 318 499 225 128 re S Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 336 600 Td (Current Status) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 577 Td (The UI is usable with mock data, the) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 563 Td (contract ABI is shared, the indexer) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 549 Td (compiles, and the app can later switch) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 535 Td (to live chain data through one) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 521 Td (environment variable.) Tj ET
+q 0.070 0.070 0.100 rg 54 346 225 128 re f Q
+q 1.000 0.080 0.580 rg 54 346 4 128 re f Q
+q 0.8 w 0.170 0.170 0.200 RG 54 346 225 128 re S Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 72 447 Td (Recent Progress) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 424 Td (The app now includes demo bounties,) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 410 Td (detail pages, a new bounty preview form,) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 396 Td (deterministic date formatting, and a) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 382 Td (stable webpack dev script.) Tj ET
+q 0.070 0.070 0.100 rg 318 346 225 128 re f Q
+q 1.000 0.680 0.200 rg 318 346 4 128 re f Q
+q 0.8 w 0.170 0.170 0.200 RG 318 346 225 128 re S Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 336 447 Td (Main Pending Step) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 424 Td (Deploy BountyBoard, copy the contract) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 410 Td (address into the web environment file,) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 396 Td (and connect the indexer to the same) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 382 Td (address.) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 317 Td (System Highlights) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 292 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 292 Td (Frontend: Next.js, TypeScript, Tailwind, Cyber Aurora visual system, demo-mode fallback.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 271.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 271.5 Td (Contract: Solidity escrow lifecycle for ETH and ERC-20 bounties with deadlines and) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 256 Td (dispute resolution.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 235.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 235.5 Td (Indexer: TypeScript worker designed to backfill confirmed logs into Prisma/Postgres.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 215 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 215 Td (Shared artifacts: generated ABI and address handoff folder prepared for deployment.) Tj ET
+q 0.7 w 0.180 0.180 0.220 RG 54 44 m 542 44 l S Q
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 54 25 Td (Decentralized Bounty Board) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 406 25 Td (English system progress document) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 596 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 3877 >>
+stream
+q 0.000 0.000 0.000 rg 0 0 596 842 re f Q
+q 0.020 0.300 0.200 rg 0 842 m 250 842 l 120 722 l 0 692 l h f Q
+q 0.220 0.080 0.420 rg 596 822 m 596 687 l 380 762 l 460 842 l h f Q
+q 0.7 w 0.180 0.180 0.220 RG 54 790 m 542 790 l S Q
+BT /F2 8.5 Tf 0.080 0.950 0.580 rg 54 806 Td (SYSTEM ARCHITECTURE) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 426 806 Td (Progress Report 5 | Page 3) Tj ET
+BT /F2 28 Tf 1.000 1.000 1.000 rg 54 742 Td (System Architecture) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 707 Td (The project separates money/state from human-readable metadata and indexed search. The) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 690 Td (blockchain remains the source of truth, IPFS stores rich bounty content, and Postgres) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 673 Td (supports fast dashboards once the indexer is connected.) Tj ET
+q 0.070 0.070 0.100 rg 70 564 125 48 re f Q
+q 1.2 w 0.080 0.950 0.580 RG 70 564 125 48 re S Q
+BT /F2 10.5 Tf 1.000 1.000 1.000 rg 82 583 Td (Poster) Tj ET
+q 0.070 0.070 0.100 rg 70 489 125 48 re f Q
+q 1.2 w 0.600 0.270 1.000 RG 70 489 125 48 re S Q
+BT /F2 10.5 Tf 1.000 1.000 1.000 rg 82 508 Td (Hunter) Tj ET
+q 0.070 0.070 0.100 rg 70 414 125 48 re f Q
+q 1.2 w 1.000 0.080 0.580 RG 70 414 125 48 re S Q
+BT /F2 10.5 Tf 1.000 1.000 1.000 rg 82 433 Td (Arbitrator) Tj ET
+q 0.070 0.070 0.100 rg 230 489 125 48 re f Q
+q 1.2 w 1.000 1.000 1.000 RG 230 489 125 48 re S Q
+BT /F2 10.5 Tf 1.000 1.000 1.000 rg 242 508 Td (Next.js Web UI) Tj ET
+q 0.070 0.070 0.100 rg 390 544 125 48 re f Q
+q 1.2 w 0.080 0.950 0.580 RG 390 544 125 48 re S Q
+BT /F2 10.5 Tf 1.000 1.000 1.000 rg 402 563 Td (BountyBoard.sol) Tj ET
+q 0.070 0.070 0.100 rg 390 434 125 48 re f Q
+q 1.2 w 0.600 0.270 1.000 RG 390 434 125 48 re S Q
+BT /F2 10.5 Tf 1.000 1.000 1.000 rg 402 453 Td (Contract Events) Tj ET
+q 0.070 0.070 0.100 rg 230 319 125 48 re f Q
+q 1.2 w 1.000 0.080 0.580 RG 230 319 125 48 re S Q
+BT /F2 10.5 Tf 1.000 1.000 1.000 rg 242 338 Td (Indexer + Prisma) Tj ET
+q 0.070 0.070 0.100 rg 390 319 125 48 re f Q
+q 1.2 w 1.000 0.680 0.200 RG 390 319 125 48 re S Q
+BT /F2 10.5 Tf 1.000 1.000 1.000 rg 402 338 Td (Postgres + IPFS) Tj ET
+q 1 w 0.350 0.350 0.420 RG 195 588 m 230 513 l S Q
+q 1 w 0.350 0.350 0.420 RG 195 513 m 230 513 l S Q
+q 1 w 0.350 0.350 0.420 RG 195 438 m 230 513 l S Q
+q 1 w 0.350 0.350 0.420 RG 355 513 m 390 568 l S Q
+q 1 w 0.350 0.350 0.420 RG 452 544 m 452 482 l S Q
+q 1 w 0.350 0.350 0.420 RG 390 434 m 355 343 l S Q
+q 1 w 0.350 0.350 0.420 RG 355 343 m 390 343 l S Q
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 252 Td (Layer Responsibilities) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 222 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 222 Td (Frontend handles browsing, wallet connection, form flows, mock preview data, and contract) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 206.5 Td (reads/writes.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 186 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 186 Td (Smart contract enforces escrow, status transitions, deadlines, applications, payouts,) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 170.5 Td (refunds, and arbitrator decisions.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 150 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 150 Td (Indexer reads confirmed events in block/log order and writes query-friendly rows with) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 134.5 Td (checkpoint recovery.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 114 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 114 Td (Shared folder keeps generated ABI and future deployed addresses consistent across) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 98.5 Td (packages.) Tj ET
+q 0.7 w 0.180 0.180 0.220 RG 54 44 m 542 44 l S Q
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 54 25 Td (Decentralized Bounty Board) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 406 25 Td (English system progress document) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 596 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3525 >>
+stream
+q 0.000 0.000 0.000 rg 0 0 596 842 re f Q
+q 0.020 0.300 0.200 rg 0 842 m 250 842 l 120 722 l 0 692 l h f Q
+q 0.220 0.080 0.420 rg 596 822 m 596 687 l 380 762 l 460 842 l h f Q
+q 0.7 w 0.180 0.180 0.220 RG 54 790 m 542 790 l S Q
+BT /F2 8.5 Tf 0.080 0.950 0.580 rg 54 806 Td (BOUNTY WORKFLOW) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 426 806 Td (Progress Report 5 | Page 4) Tj ET
+BT /F2 28 Tf 1.000 1.000 1.000 rg 54 742 Td (Bounty Workflow) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 707 Td (A bounty moves through a controlled lifecycle. Each state is intentionally narrow so) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 690 Td (users can understand who may act, when funds can move, and what happens when a deadline) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 673 Td (passes.) Tj ET
+q 0.070 0.070 0.100 rg 80 562 110 50 re f Q
+q 1.1 w 0.080 0.950 0.580 RG 80 562 110 50 re S Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 98 582 Td (Open) Tj ET
+q 0.070 0.070 0.100 rg 240 562 110 50 re f Q
+q 1.1 w 0.600 0.270 1.000 RG 240 562 110 50 re S Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 258 582 Td (Claimed) Tj ET
+q 0.070 0.070 0.100 rg 400 562 110 50 re f Q
+q 1.1 w 1.000 0.080 0.580 RG 400 562 110 50 re S Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 418 582 Td (Submitted) Tj ET
+q 0.070 0.070 0.100 rg 400 447 110 50 re f Q
+q 1.1 w 0.080 0.950 0.580 RG 400 447 110 50 re S Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 418 467 Td (Paid) Tj ET
+q 0.070 0.070 0.100 rg 240 447 110 50 re f Q
+q 1.1 w 1.000 0.680 0.200 RG 240 447 110 50 re S Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 258 467 Td (Disputed) Tj ET
+q 0.070 0.070 0.100 rg 80 447 110 50 re f Q
+q 1.1 w 0.600 0.270 1.000 RG 80 447 110 50 re S Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 98 467 Td (Resolved) Tj ET
+q 0.070 0.070 0.100 rg 80 332 110 50 re f Q
+q 1.1 w 1.000 0.080 0.580 RG 80 332 110 50 re S Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 98 352 Td (Refunded) Tj ET
+q 1.1 w 0.380 0.380 0.460 RG 190 587 m 240 587 l S Q
+q 1.1 w 0.380 0.380 0.460 RG 350 587 m 400 587 l S Q
+q 1.1 w 0.380 0.380 0.460 RG 455 562 m 455 497 l S Q
+q 1.1 w 0.380 0.380 0.460 RG 400 472 m 350 472 l S Q
+q 1.1 w 0.380 0.380 0.460 RG 240 472 m 190 472 l S Q
+q 1.1 w 0.380 0.380 0.460 RG 135 562 m 135 382 l S Q
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 272 Td (Key Rules) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 242 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 242 Td (Posters create bounties by locking ETH or supported ERC-20 rewards in escrow.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 221.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 221.5 Td (Hunters either claim public bounties directly or apply when poster approval is required.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 201 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 201 Td (After work is submitted, the poster may approve payment or either party may raise a) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 185.5 Td (dispute before review expiry.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 165 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 165 Td (If nobody submits by the submission deadline, the poster can reclaim the escrow.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 144.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 144.5 Td (If review time expires without approval or dispute, the hunter can force payment.) Tj ET
+q 0.7 w 0.180 0.180 0.220 RG 54 44 m 542 44 l S Q
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 54 25 Td (Decentralized Bounty Board) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 406 25 Td (English system progress document) Tj ET
+
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 596 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 3449 >>
+stream
+q 0.000 0.000 0.000 rg 0 0 596 842 re f Q
+q 0.020 0.300 0.200 rg 0 842 m 250 842 l 120 722 l 0 692 l h f Q
+q 0.220 0.080 0.420 rg 596 822 m 596 687 l 380 762 l 460 842 l h f Q
+q 0.7 w 0.180 0.180 0.220 RG 54 790 m 542 790 l S Q
+BT /F2 8.5 Tf 0.080 0.950 0.580 rg 54 806 Td (SMART CONTRACT MODULE) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 426 806 Td (Progress Report 5 | Page 5) Tj ET
+BT /F2 28 Tf 1.000 1.000 1.000 rg 54 742 Td (Smart Contract Module) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 707 Td (The Solidity contract is the authority for money movement and bounty state. It supports a) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 690 Td (v1 trusted-arbitrator model and includes several safeguards added during the current) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 673 Td (progress cycle.) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 632 Td (Implemented Contract Capabilities) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 602 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 602 Td (ETH and ERC-20 bounty creation with escrowed rewards.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 581.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 581.5 Td (Low-level ERC-20 transfer helpers that accept standard and no-return tokens.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 561 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 561 Td (Fee-on-transfer token rejection by comparing contract balance before and after transfer.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 540.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 540.5 Td (Manual non-reentrancy guard on payout and escrow-moving paths.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 520 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 520 Td (Open bounty cancellation, expired-bounty reclaim, and review-timeout force claim.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 499.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 499.5 Td (Optional apply-to-bounty and poster-accept flow for technical or invite-only work.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 479 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 479 Td (Two-step owner and arbitrator rotation to avoid permanent dispute lockup.) Tj ET
+q 0.070 0.070 0.100 rg 54 187 225 115 re f Q
+q 0.080 0.950 0.580 rg 54 187 4 115 re f Q
+q 0.8 w 0.170 0.170 0.200 RG 54 187 225 115 re S Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 72 275 Td (Security Direction) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 252 Td (The design avoids moving funds until) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 238 Td (status has changed and now has explicit) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 224 Td (errors for easier frontend messaging.) Tj ET
+q 0.070 0.070 0.100 rg 318 187 225 115 re f Q
+q 0.600 0.270 1.000 rg 318 187 4 115 re f Q
+q 0.8 w 0.170 0.170 0.200 RG 318 187 225 115 re S Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 336 275 Td (Testing Direction) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 252 Td (The contract test suite covers happy) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 238 Td (paths and negative cases for callers,) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 224 Td (statuses, deadlines, token behavior, and) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 210 Td (disputes.) Tj ET
+q 0.7 w 0.180 0.180 0.220 RG 54 44 m 542 44 l S Q
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 54 25 Td (Decentralized Bounty Board) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 406 25 Td (English system progress document) Tj ET
+
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 596 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3717 >>
+stream
+q 0.000 0.000 0.000 rg 0 0 596 842 re f Q
+q 0.020 0.300 0.200 rg 0 842 m 250 842 l 120 722 l 0 692 l h f Q
+q 0.220 0.080 0.420 rg 596 822 m 596 687 l 380 762 l 460 842 l h f Q
+q 0.7 w 0.180 0.180 0.220 RG 54 790 m 542 790 l S Q
+BT /F2 8.5 Tf 0.080 0.950 0.580 rg 54 806 Td (FRONTEND MODULE) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 426 806 Td (Progress Report 5 | Page 6) Tj ET
+BT /F2 28 Tf 1.000 1.000 1.000 rg 54 742 Td (Frontend Module) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 707 Td (The web application is a Next.js interface styled with the Cyber Aurora theme. It) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 690 Td (currently prioritizes a convincing demo experience while preserving the path to live) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 673 Td (wallet and contract integration.) Tj ET
+q 0.070 0.070 0.100 rg 54 505 225 122 re f Q
+q 0.080 0.950 0.580 rg 54 505 4 122 re f Q
+q 0.8 w 0.170 0.170 0.200 RG 54 505 225 122 re S Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 72 600 Td (Visual System) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 577 Td (Pure black backgrounds, aurora) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 563 Td (gradients, luminous accents,) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 549 Td (high-contrast text, and a dynamic) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 535 Td (animated background.) Tj ET
+q 0.070 0.070 0.100 rg 318 505 225 122 re f Q
+q 1.000 0.080 0.580 rg 318 505 4 122 re f Q
+q 0.8 w 0.170 0.170 0.200 RG 318 505 225 122 re S Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 336 600 Td (Demo Mode) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 577 Td (Sample bounties render automatically) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 563 Td (when no deployed contract address is) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 549 Td (configured, keeping the UI usable) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 336 535 Td (immediately.) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 457 Td (Current Routes) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 427 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 427 Td (/ - Bounty board dashboard with metrics, search surface, and bounty rows.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 406.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 406.5 Td (/bounties/[id] - Detail view with reward, deadlines, poster, hunter, metadata, and action) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 391 Td (panel.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 370.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 370.5 Td (/new - New bounty form preview that becomes active after live contract configuration.) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 277 Td (Frontend Progress Notes) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 247 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 247 Td (Wallet and contract helper layer is built on viem-compatible behavior.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 226.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 226.5 Td (Date formatting is deterministic to prevent hydration mismatch between server and browser.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 206 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 206 Td (Development script uses webpack because the local Windows environment blocked Turbopack) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 190.5 Td (persistence.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 170 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 170 Td (Live contract mode activates through NEXT_PUBLIC_BOUNTY_BOARD_ADDRESS.) Tj ET
+q 0.7 w 0.180 0.180 0.220 RG 54 44 m 542 44 l S Q
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 54 25 Td (Decentralized Bounty Board) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 406 25 Td (English system progress document) Tj ET
+
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 596 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 3115 >>
+stream
+q 0.000 0.000 0.000 rg 0 0 596 842 re f Q
+q 0.020 0.300 0.200 rg 0 842 m 250 842 l 120 722 l 0 692 l h f Q
+q 0.220 0.080 0.420 rg 596 822 m 596 687 l 380 762 l 460 842 l h f Q
+q 0.7 w 0.180 0.180 0.220 RG 54 790 m 542 790 l S Q
+BT /F2 8.5 Tf 0.080 0.950 0.580 rg 54 806 Td (INDEXER AND DATA LAYER) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 426 806 Td (Progress Report 5 | Page 7) Tj ET
+BT /F2 28 Tf 1.000 1.000 1.000 rg 54 742 Td (Indexer and Data Layer) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 707 Td (The indexer is designed to make contract events easy to query from the frontend. It) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 690 Td (stores bounties, disputes, applications, checkpoints, and IPFS metadata cache records) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 673 Td (through Prisma.) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 632 Td (Implemented Indexer Features) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 602 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 602 Td (Reads BountyBoard events with viem against Base Sepolia configuration.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 581.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 581.5 Td (Backfills from the last checkpoint and processes only confirmed blocks using a) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 566 Td (configurable lag.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 545.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 545.5 Td (Groups logs by block, sorts by log index, and updates the checkpoint in the same) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 530 Td (transaction.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 509.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 509.5 Td (Uses upserts to tolerate out-of-order event arrival during backfill.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 489 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 489 Td (Keys disputes by transaction hash and log index to reduce duplicate risk.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 468.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 468.5 Td (Handles SIGINT and SIGTERM for clean shutdown.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 448 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 448 Td (Exposes a JSON health endpoint with readiness, contract address, last indexed block, and) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 432.5 Td (last error.) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 257 Td (Stored Data Models) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 227 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 227 Td (Bounty, Dispute, Application, ProcessedLog, Checkpoint, and IpfsCache.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 206.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 206.5 Td (IPFS worker hydrates metadata JSON from ipfs:// URIs into a cache table for faster) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 191 Td (rendering.) Tj ET
+q 0.7 w 0.180 0.180 0.220 RG 54 44 m 542 44 l S Q
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 54 25 Td (Decentralized Bounty Board) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 406 25 Td (English system progress document) Tj ET
+
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 596 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 3113 >>
+stream
+q 0.000 0.000 0.000 rg 0 0 596 842 re f Q
+q 0.020 0.300 0.200 rg 0 842 m 250 842 l 120 722 l 0 692 l h f Q
+q 0.220 0.080 0.420 rg 596 822 m 596 687 l 380 762 l 460 842 l h f Q
+q 0.7 w 0.180 0.180 0.220 RG 54 790 m 542 790 l S Q
+BT /F2 8.5 Tf 0.080 0.950 0.580 rg 54 806 Td (REMAINING WORK AND PLAN) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 426 806 Td (Progress Report 5 | Page 8) Tj ET
+BT /F2 28 Tf 1.000 1.000 1.000 rg 54 742 Td (Remaining Work and Plan) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 707 Td (The system is ready for the next integration phase. The main task is to move from demo) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 690 Td (mode to a deployed contract and connect the frontend and indexer to the same chain) Tj ET
+BT /F1 11 Tf 0.700 0.700 0.750 rg 54 673 Td (configuration.) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 54 632 Td (Next Milestones) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 602 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 602 Td (Deploy BountyBoard to Base Sepolia or the chosen test network.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 581.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 581.5 Td (Save the deployed address in shared/addresses/<chain-id>.json and apps/web/.env.local.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 561 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 561 Td (Start the web app in live mode and verify bountyCount and getBounty reads.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 540.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 540.5 Td (Configure DATABASE_URL, RPC_URL, BOUNTY_BOARD_ADDRESS, and run the indexer.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 520 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 520 Td (Create at least one real test bounty and validate create, claim/apply, submit, approve,) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 504.5 Td (dispute, and refund flows.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 484 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 484 Td (Add end-to-end browser smoke tests for the happy path before public demo.) Tj ET
+BT /F2 12.5 Tf 0.080 0.950 0.580 rg 54 463.5 Td (-) Tj ET
+BT /F1 10.5 Tf 0.700 0.700 0.750 rg 70 463.5 Td (Prepare a short deployment guide and troubleshooting checklist for future contributors.) Tj ET
+q 0.070 0.070 0.100 rg 54 165 489 92 re f Q
+q 0.080 0.950 0.580 rg 54 165 4 92 re f Q
+q 0.8 w 0.170 0.170 0.200 RG 54 165 489 92 re S Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 72 230 Td (Conclusion) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 207 Td (The current system has a strong foundation: escrow logic, indexed data design, a polished demo) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 193 Td (interface, and a clear path to live smart contract integration. The next progress cycle should) Tj ET
+BT /F1 9.6 Tf 0.700 0.700 0.750 rg 72 179 Td (focus on deployment, live verification, and user-flow testing.) Tj ET
+q 0.7 w 0.180 0.180 0.220 RG 54 44 m 542 44 l S Q
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 54 25 Td (Decentralized Bounty Board) Tj ET
+BT /F1 8.5 Tf 0.480 0.480 0.540 rg 406 25 Td (English system progress document) Tj ET
+
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 596 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000228 00000 n 
+0000000333 00000 n 
+0000001649 00000 n 
+0000001795 00000 n 
+0000006252 00000 n 
+0000006398 00000 n 
+0000010327 00000 n 
+0000010474 00000 n 
+0000014052 00000 n 
+0000014200 00000 n 
+0000017702 00000 n 
+0000017850 00000 n 
+0000021620 00000 n 
+0000021768 00000 n 
+0000024936 00000 n 
+0000025084 00000 n 
+0000028250 00000 n 
+0000028398 00000 n 
+trailer
+<< /Size 22 /Root 21 0 R >>
+startxref
+28448
+%%EOF

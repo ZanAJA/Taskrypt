@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="body" x1="25" y1="6" x2="35" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c4ffe8"/><stop offset=".16" stop-color="#49edb0"/><stop offset=".43" stop-color="#147b59"/><stop offset=".7" stop-color="#062e24"/><stop offset="1" stop-color="#d875af"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="51" y1="53" x2="30" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c0ffe5"/><stop offset=".28" stop-color="#49d9a2"/><stop offset=".64" stop-color="#07513c"/><stop offset="1" stop-color="#071a14"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="8" y1="44" x2="37" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffb3dc"/><stop offset=".32" stop-color="#db70ad"/><stop offset="1" stop-color="#164c39"/>
+    </linearGradient>
+  </defs>
+  <path d="M23 9C27 1 37 2 41 11L47 25C38 16 31 13 26 24L18 42L8 43Z" fill="url(#body)"/>
+  <path d="M8 43L18 25C14 40 19 49 33 49L46 53C30 65 0 59 8 43Z" fill="url(#pink)"/>
+  <path d="M41 11L57 43C64 59 46 63 33 55L20 48C37 53 48 51 45 40L35 20Z" fill="url(#fold)"/>
+  <path d="M24 10C28 4 35 5 39 12M49 38C55 50 49 55 41 54" stroke="#dcfff0" stroke-opacity=".75" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M10 44C6 54 19 59 29 56" stroke="#ffbadf" stroke-opacity=".55" stroke-width=".8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,19 @@
+.next/
+.taskrypt-data/
+node_modules/
+*.tsbuildinfo
+.env*
+!.env.example
+npm-debug.log*
+
+# Experimental procedural Three.js hero (kept locally for future iteration)
+/components/NetworkEarth.tsx
+/public/earth-surface.jpg
+/components/LivingHeroArtwork.tsx
+/public/taskrypt-network-earth-hero.png
+/scripts/verify-earth.cjs
+/earth-desktop.png
+/earth-pointer.png
+/earth-mobile.png
+
+.vercel

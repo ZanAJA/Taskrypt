@@ -1,0 +1,9 @@
+export type TaskState = "Open" | "Claimed" | "Submitted" | "Paid" | "Disputed" | "Resolved" | "Refunded";
+export type Profile = { id: string; name: string; bio: string; skills: string[]; portfolio: string; wallet?: string; joined: number; email?: string; headline?: string; location?: string; avatar?: string };
+export type WorkspaceTask = { id: string; title: string; description: string; category: string; reward: string; asset: string; deadline: string; poster: string; builder?: string; status: TaskState; created: number; preview: boolean; claimedAt?:number; reviewDeadline?:number; disputeRaisedAt?:number; disputeRaisedBy?:string; statusBeforeDispute?:"Claimed"|"Submitted"; resolvedFor?:string; completedAt?:number };
+export type Entry = { id: string; taskId: string; author: string; kind: "message" | "submission" | "evidence" | "application" | "event"; text: string; url?: string; fileId?: string; created: number; status?: string };
+export type Milestone = { id: string; taskId: string; title: string; amount: string; status: "Planned" | "Submitted" | "Approved"; evidence?: string };
+export type Review = { id: string; taskId: string; author: string; recipient: string; rating: number; text: string; created: number };
+export type Alert = { id: string; owner: string; category: string; minimum: string };
+export type Notification = { id: string; owner: string; taskId?: string; text: string; created: number; read: boolean; kind?:"application"|"delivery"|"deadline"|"message"|"system" };
+export type WorkspaceData = { me: Profile; auth?: { signedIn:boolean; method:"password"|"wallet"|"guest"; email?:string }; profiles: Profile[]; tasks: WorkspaceTask[]; entries: Entry[]; milestones: Milestone[]; reviews: Review[]; saved: string[]; alerts: Alert[]; notifications: Notification[] };

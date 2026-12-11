@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.npm-cache/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Frontend
+.next/
+.taskrypt-data/
+out/
+dist/
+
+# Foundry
+cache/
+broadcast/
+contracts/cache/
+contracts/out/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.vercel/
+
+# Foundry libs
+contracts/lib/
+
+# Local tooling / scratch
+.claude/
+tmp/
+**/.next/
+**/node_modules/
+
+# Old local-only history of apps/web (kept on disk)
+apps/web/.git-local-history/
+apps/web/.openai/

@@ -1,0 +1,76 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Bounty {
+  id                 BigInt   @id
+  poster             String
+  hunter             String?
+  token              String
+  amount             String
+  metadataURI        String
+  requiresApproval   Boolean  @default(false)
+  submissionHash     String?
+  status             String
+  submissionDeadline BigInt
+  reviewDeadline     BigInt?
+  createdAtBlock     BigInt
+  updatedAt          DateTime @updatedAt
+  createdAt          DateTime @default(now())
+
+  disputes Dispute[]
+}
+
+model Dispute {
+  id        String   @id
+  bountyId  BigInt
+  raisedBy  String
+  winner    String?
+  status    String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  bounty Bounty @relation(fields: [bountyId], references: [id])
+}
+
+model Application {
+  id        String   @id
+  bountyId  BigInt
+  hunter    String
+  status    String   @default("Pending")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([bountyId, hunter])
+  @@index([bountyId])
+}
+
+model ProcessedLog {
+  id          String   @id
+  blockNumber BigInt
+  processedAt DateTime @default(now())
+
+  @@index([blockNumber])
+}
+
+model Checkpoint {
+  id                 String   @id
+  contractAddress    String
+  lastProcessedBlock BigInt
+  updatedAt          DateTime @updatedAt
+}
+
+model IpfsCache {
+  uri       String   @id
+  status    String
+  content   Json?
+  error     String?
+  fetchedAt DateTime?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

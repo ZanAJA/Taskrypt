@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: stable
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Foundry libraries
+        run: forge install foundry-rs/forge-std --no-commit
+
+      - name: Generate Prisma client
+        run: npm --workspace services/indexer run prisma:generate
+
+      - name: Check contract formatting
+        run: forge fmt --check
+
+      - name: Run contract tests
+        run: forge test
+
+      - name: Run Slither
+        uses: crytic/slither-action@v0.4.1
+        with:
+          target: contracts/src/BountyBoard.sol
+
+      - name: Lint web app
+        run: npm run lint:web
+
+      - name: Build web app
+        run: npm run build:web
+
+      - name: Typecheck indexer
+        run: npm run build:indexer

@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <main className="work-shell not-found-page"><section className="work-panel not-found-card"><span className="work-eyebrow">404 · NOT FOUND</span><h1>This page isn’t here.</h1><p>The link may be outdated, or the task may no longer be available.</p><div className="work-actions"><Link className="work-button" href="/bounties">Explore tasks</Link><Link className="work-button secondary" href="/">Back home</Link></div></section></main>;}

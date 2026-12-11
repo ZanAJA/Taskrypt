@@ -1,0 +1,230 @@
+/*
+ * Light mode: invert black ↔ white while keeping hue, then strip spray/aurora
+ * leftovers so the UI reads clean (especially the homepage hero).
+ */
+html[data-theme="light"] {
+  color-scheme: light;
+  background: #ffffff;
+  --paper: #f7f8f6;
+  --surface: #ffffff;
+  --surface-strong: #eef1ee;
+  --ink: #050812;
+  --ash: #5c6673;
+  --line: rgba(5, 8, 18, 0.1);
+}
+
+html[data-theme="light"] body {
+  background: #000000;
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* Restore photographic / illustrative color after the body invert. */
+html[data-theme="light"] :is(img, video, canvas, iframe, [data-keep-color]) {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+html[data-theme="light"] .shell-page-content :is(input, select, textarea) {
+  color-scheme: light;
+}
+
+/* ---------- Kill spray / aurora / grain leftovers ---------- */
+
+html[data-theme="light"] body::before,
+html[data-theme="light"] .shell-aurora,
+html[data-theme="light"] .shell-aurora::after,
+html[data-theme="light"] .shell-aurora i,
+html[data-theme="light"] .overview-hero-aurora,
+html[data-theme="light"] .overview-hero-video-grade,
+html[data-theme="light"] .overview-hero-video-grade::after,
+html[data-theme="light"] .ambient-glow,
+html[data-theme="light"] .ambient-scanline,
+html[data-theme="light"] .ambient-horizon,
+html[data-theme="light"] .ambient-grid,
+html[data-theme="light"] .aurora-shell::after,
+html[data-theme="light"] .premium-surface::after,
+html[data-theme="light"] .page-artwork-veil,
+html[data-theme="light"] .workspace-loading::before,
+html[data-theme="light"] .shell-page-content .work-heading:has(h1)::before,
+html[data-theme="light"] .chat-dock-glow,
+html[data-theme="light"] .chat-hub::before,
+html[data-theme="light"] .logo-aurora,
+html[data-theme="light"] .taskrypt-logo-reflection {
+  display: none !important;
+  content: none !important;
+  opacity: 0 !important;
+  background: none !important;
+  background-image: none !important;
+  animation: none !important;
+  filter: none !important;
+  box-shadow: none !important;
+}
+
+/* Flat surfaces — no pink/mint radial wash behind the shell. */
+html[data-theme="light"] html,
+html[data-theme="light"] body,
+html[data-theme="light"] .app-shell,
+html[data-theme="light"] .shell-content,
+html[data-theme="light"] .shell-sidebar,
+html[data-theme="light"] .shell-drawer,
+html[data-theme="light"] .shell-mobile-header,
+html[data-theme="light"] .page-art-surface,
+html[data-theme="light"] .shell-page-content,
+html[data-theme="light"] .shell-page-content > main,
+html[data-theme="light"] .shell-page-content > .work-shell,
+html[data-theme="light"] .reference-overview,
+html[data-theme="light"] .overview-examples,
+html[data-theme="light"] .reference-testimonials,
+html[data-theme="light"] .reference-footer,
+html[data-theme="light"] .aurora-sky {
+  background: #000 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .aurora-sky {
+  height: 18rem;
+}
+
+html[data-theme="light"] .page-artwork,
+html[data-theme="light"] .page-artwork img,
+html[data-theme="light"] .page-artwork::after {
+  opacity: 0 !important;
+  background: none !important;
+  filter: none !important;
+}
+
+/* ---------- Clean homepage hero ---------- */
+
+html[data-theme="light"] .overview-hero {
+  background: #000 !important;
+  background-image: none !important;
+  min-height: 580px;
+  filter: none !important;
+}
+
+/* Drop the textured video/aurora plate entirely in light mode. */
+html[data-theme="light"] .overview-living-art,
+html[data-theme="light"] .overview-hero-video,
+html[data-theme="light"] .overview-hero-art,
+html[data-theme="light"] .overview-art-canvas {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+html[data-theme="light"] .overview-hero-shade {
+  background: #000 !important;
+  background-image: none !important;
+}
+
+html[data-theme="light"] .overview-hero-inner {
+  max-width: 720px;
+  padding-top: 96px;
+}
+
+html[data-theme="light"] .overview-hero h1,
+html[data-theme="light"] .overview-hero h1 span,
+html[data-theme="light"] .aurora-text,
+html[data-theme="light"] .gradient-text {
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+html[data-theme="light"] .overview-hero-copy {
+  color: #c5cec9 !important;
+}
+
+html[data-theme="light"] .overview-primary-action,
+html[data-theme="light"] .overview-primary-action:hover,
+html[data-theme="light"] .overview-secondary-action,
+html[data-theme="light"] .overview-secondary-action:hover {
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html[data-theme="light"] .overview-category-row,
+html[data-theme="light"] .overview-category-row:hover {
+  background: #0a0a0a !important;
+  background-image: none !important;
+}
+
+html[data-theme="light"] .overview-category-row > svg:first-child,
+html[data-theme="light"] .shell-nav-link[aria-current="page"] > svg,
+html[data-theme="light"] .taskrypt-logo-icon,
+html[data-theme="light"] .logo-icon-light {
+  filter: none !important;
+}
+
+html[data-theme="light"] .shell-nav-link[aria-current="page"],
+html[data-theme="light"] .shell-brand > span,
+html[data-theme="light"] .shell-mobile-brand > span {
+  text-shadow: none !important;
+}
+
+html[data-theme="light"] .reference-footer,
+html[data-theme="light"] .overview-examples,
+html[data-theme="light"] .overview-brief-thumb::after {
+  background-image: none !important;
+}
+
+html[data-theme="light"] .shell-sidebar,
+html[data-theme="light"] .shell-drawer {
+  border-right-color: #ffffff18 !important;
+}
+
+/* Cards / panels: flat, no tinted inner glow. */
+html[data-theme="light"] .shell-page-content :is(.surface-card, .aurora-panel, .work-panel),
+html[data-theme="light"] .shell-page-content .work-metrics > div,
+html[data-theme="light"] .shell-page-content .work-metrics > div:nth-child(n),
+html[data-theme="light"] .viz-metric {
+  background: #0a0a0a !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html[data-theme="light"] .shell-active-glass,
+html[data-theme="light"] .shell-active-glass::after {
+  box-shadow: none !important;
+  animation: none !important;
+  background: #ffffff10 !important;
+  background-image: none !important;
+  border-color: #ffffff22 !important;
+}
+
+html[data-theme="light"] .shell-active-glass::after {
+  display: none !important;
+}
+
+html[data-theme="light"] .header-utilities button:hover,
+html[data-theme="light"] .header-utilities button[data-state="open"] {
+  background: #ffffff14 !important;
+  box-shadow: none !important;
+}
+
+/* Theme toggle */
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  min-height: 40px;
+  border-radius: 50px;
+  color: #dce9e2;
+  transition: color .2s ease, background .22s ease, transform .22s ease;
+}
+
+.theme-toggle:hover {
+  color: #f5fff9;
+  background: #ffffff14;
+  transform: translateY(-1px);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid #64eab6;
+  outline-offset: 4px;
+}
+
+html[data-theme="light"] .theme-toggle:hover {
+  background: #ffffff18;
+}

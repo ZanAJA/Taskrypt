@@ -1,0 +1,170 @@
+{
+  "input": "C:\\Users\\izyan\\CTF\\Bounty Things\\doc-output\\Taskrypt_Website_System_Documentation.docx",
+  "fonts_by_char_count": {
+    "Helvetica Neue": 40787
+  },
+  "direct_run_formatting_runs": 668,
+  "direct_paragraph_formatting_paragraphs": 557,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 7,
+      "text": "Website System Documentation",
+      "style": "Title"
+    },
+    {
+      "para_index": 15,
+      "text": "1. Executive overview and product model",
+      "style": "normal"
+    },
+    {
+      "para_index": 16,
+      "text": "2. Users roles and permissions",
+      "style": "normal"
+    },
+    {
+      "para_index": 17,
+      "text": "3. Website routes and interface functions",
+      "style": "normal"
+    },
+    {
+      "para_index": 18,
+      "text": "4. Core user workflows",
+      "style": "normal"
+    },
+    {
+      "para_index": 19,
+      "text": "5. Blockchain and escrow design",
+      "style": "normal"
+    },
+    {
+      "para_index": 20,
+      "text": "6. Frontend and interaction architecture",
+      "style": "normal"
+    },
+    {
+      "para_index": 21,
+      "text": "7. Server application and authentication",
+      "style": "normal"
+    },
+    {
+      "para_index": 22,
+      "text": "8. Messaging and notifications",
+      "style": "normal"
+    },
+    {
+      "para_index": 23,
+      "text": "9. Data storage indexing and IPFS",
+      "style": "normal"
+    },
+    {
+      "para_index": 24,
+      "text": "10. API contracts security testing and operations",
+      "style": "normal"
+    },
+    {
+      "para_index": 25,
+      "text": "11. Known limitations roadmap repository map and glossary",
+      "style": "normal"
+    },
+    {
+      "para_index": 215,
+      "text": "STATUS\nCurrent implementation reference",
+      "style": "normal"
+    },
+    {
+      "para_index": 216,
+      "text": "STATUS\nCurrent implementation reference",
+      "style": "normal"
+    },
+    {
+      "para_index": 217,
+      "text": "OWNER\nTaskrypt project",
+      "style": "normal"
+    },
+    {
+      "para_index": 218,
+      "text": "OWNER\nTaskrypt project",
+      "style": "normal"
+    },
+    {
+      "para_index": 219,
+      "text": "LAST UPDATED\nSeptember 8, 2026",
+      "style": "normal"
+    },
+    {
+      "para_index": 220,
+      "text": "Document field",
+      "style": "normal"
+    },
+    {
+      "para_index": 221,
+      "text": "Value",
+      "style": "normal"
+    },
+    {
+      "para_index": 230,
+      "text": "Capability",
+      "style": "normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 6,
+        "text": "Taskrypt",
+        "style": "Title"
+      },
+      {
+        "para_index": 7,
+        "text": "Website System Documentation",
+        "style": "Title"
+      },
+      {
+        "para_index": 9,
+        "text": "",
+        "style": "normal"
+      },
+      {
+        "para_index": 12,
+        "text": "This document explains Taskrypt as a product and as a software system. It begins with the user experience, then follows ",
+        "style": "normal"
+      },
+      {
+        "para_index": 13,
+        "text": "The most important distinction is between preview collaboration and on-chain settlement. The local workspace supports ac",
+        "style": "normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 6,
+        "run_text": "Taskrypt",
+        "style": "Title"
+      },
+      {
+        "para_index": 7,
+        "run_text": "Website System Documentation",
+        "style": "Title"
+      },
+      {
+        "para_index": 12,
+        "run_text": "This document explains Taskrypt as a product and as a software system. It begins",
+        "style": "normal"
+      },
+      {
+        "para_index": 13,
+        "run_text": "The most important distinction is between preview collaboration and on-chain set",
+        "style": "normal"
+      },
+      {
+        "para_index": 15,
+        "run_text": "1. ",
+        "style": "normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

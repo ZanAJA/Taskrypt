@@ -1,0 +1,2 @@
+"use client";
+export default function GlobalError({reset}:{error:Error&{digest?:string};reset:()=>void}){return <html lang="en"><body><main className="work-shell"><section className="work-panel" role="alert"><h1>Taskrypt needs a fresh start.</h1><p>Reload this view to reconnect. Your saved data is untouched.</p><button className="work-button" onClick={reset}>Reload Taskrypt</button></section></main></body></html>;}

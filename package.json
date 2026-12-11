@@ -1,0 +1,22 @@
+{
+  "name": "decentralized-bounty-board",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A decentralized bounty board with escrow, submissions, disputes, and an indexed frontend.",
+  "workspaces": [
+    "apps/web",
+    "services/indexer"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace apps/web run dev",
+    "build:web": "npm --workspace apps/web run build",
+    "lint:web": "npm --workspace apps/web run lint",
+    "dev:indexer": "npm --workspace services/indexer run dev",
+    "build:indexer": "npm --workspace services/indexer run build",
+    "test:contracts": "forge test",
+    "export:abi": "node scripts/export-abi.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
